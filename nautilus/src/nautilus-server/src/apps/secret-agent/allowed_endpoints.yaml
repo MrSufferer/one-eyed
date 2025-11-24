@@ -1,0 +1,5 @@
+endpoints:
+  - api.openai.com
+  - generativelanguage.googleapis.com
+  - api.anthropic.com
+

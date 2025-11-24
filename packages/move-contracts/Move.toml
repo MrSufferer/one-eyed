@@ -1,0 +1,14 @@
+[package]
+name = "SecretAgent"
+version = "1.0.0"
+edition = "2024"
+
+[addresses]
+secretagent = "0x0"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "61dcfdbe2ddc7ad05d27fc10cd09d4c6cc151acd" }
+enclave = { git = "https://github.com/MystenLabs/nautilus.git", subdir = "move/enclave", rev = "main" }
+
+[dev-dependencies]
+

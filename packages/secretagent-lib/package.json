@@ -1,0 +1,37 @@
+{
+  "name": "secretagent.sh",
+  "version": "1.1.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "dev": "dmno run -w -- tsup --watch",
+    "build": "dmno run -- tsup",
+    "prepublish": "SECRETAGENT_ENV=production pnpm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "files": [
+    "/dist"
+  ],
+  "main": "dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "ts-src": "./src/index.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.40",
+    "@mysten/sui": "^1.0.0",
+    "ky": "^1.7.4",
+    "undici": "^7.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "dmno": "^0.0.37",
+    "tsup": "^8.3.6"
+  }
+}
